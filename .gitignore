@@ -1,0 +1,41 @@
+# Model weights / checkpoints — too large for the repo, live in the Docker image
+*.pth
+*.pt
+*.ckpt
+checkpoint_*.pth
+nnUNetTrainer*/
+results/
+nnUNet_results/
+nnUNet_raw/
+nnUNet_preprocessed/
+
+# Data — never commit challenge data or patient scans
+*.nii
+*.nii.gz
+Training/
+Validation/
+Testing/
+input/
+output/
+
+# Credentials / secrets — must never be committed
+.synapseConfig
+.synapse/
+rclone.conf
+*.key
+*.pem
+.env
+credentials*
+token*
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
